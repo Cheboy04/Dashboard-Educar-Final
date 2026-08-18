@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Informe de cierre de la optimización SEO de la U.E. Bilingüe Educar: rendimiento, posicionamiento local, tráfico, comportamiento de visitantes y próximos pasos." />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Informe de optimización SEO · U.E. Bilingüe Educar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-brand">
+        <img class="brand-mark" src="mindsoft_logo.png" width="72" height="72"
+             alt="Logo de Mindsoft" decoding="async" />
+        <div class="brand-meta">
+          <p class="brand-eyebrow" id="hdr-autor"></p>
+          <h1 id="hdr-titulo"></h1>
+          <p class="brand-sub" id="hdr-colegio"></p>
+        </div>
+      </div>
+      <dl class="header-facts">
+        <div><dt>Corte</dt><dd id="hdr-corte"></dd></div>
+        <div><dt>Etapas terminadas</dt><dd id="hdr-etapas"></dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <!-- ===================== NAVEGACIÓN FIJA ===================== -->
+  <nav class="topnav" aria-label="Secciones del informe">
+    <div class="wrap nav-inner" id="nav-inner"></div>
+  </nav>
+
+  <main class="wrap" id="main">
+
+    <!-- ===================== 1. RESUMEN ===================== -->
+    <section id="resumen" aria-labelledby="h-resumen">
+      <div class="block">
+        <h2 id="h-resumen">Resultados en una mirada</h2>
+        <p class="block-lead" id="resumen-lead"></p>
+        <div class="kpi-grid" id="kpi-grid"></div>
+        <div class="honesty-banner" role="note">
+          <span class="honesty-icon" aria-hidden="true">✓</span>
+          <p id="resumen-honestidad"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ESTADO POR ETAPA ===================== -->
+    <section id="etapas" aria-labelledby="h-etapas">
+      <div class="block">
+        <h2 id="h-etapas">Estado por etapa</h2>
+        <p class="block-lead">Las cinco etapas del proyecto y en qué punto está cada una.</p>
+        <div class="avance-global">
+          <div class="avance-head">
+            <span>Avance del proyecto</span>
+            <span id="avance-texto"></span>
+          </div>
+          <div class="progress"><span id="avance-barra"></span></div>
+        </div>
+        <ol class="etapas" id="etapas-lista"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== 3. RENDIMIENTO ===================== -->
+    <section id="rendimiento" aria-labelledby="h-rendimiento">
+      <div class="block">
+        <h2 id="h-rendimiento">Rendimiento y velocidad</h2>
+        <p class="block-lead" id="rendimiento-lead"></p>
+
+        <div class="honesty-banner" role="note">
+          <span class="honesty-icon" aria-hidden="true">✓</span>
+          <p id="rendimiento-honestidad"></p>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table psi-table">
+            <caption class="visually-hidden">Métricas de rendimiento en móvil y escritorio</caption>
+            <thead>
+              <tr>
+                <th scope="col">Métrica</th>
+                <th scope="col">Móvil</th>
+                <th scope="col">Escritorio</th>
+                <th scope="col">Meta de Google</th>
+                <th scope="col">Lectura</th>
+              </tr>
+            </thead>
+            <tbody id="metricas-body"></tbody>
+          </table>
+        </div>
+        <p class="footnote" id="metricas-metodologia"></p>
+
+        <div class="context-box">
+          <h3 id="nota-titulo"></h3>
+          <p id="nota-texto"></p>
+        </div>
+
+        <h3 class="sub-h">Qué se hizo y qué falta</h3>
+        <div class="estado-cols" id="rendimiento-estado"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. SEO ON-PAGE ===================== -->
+    <section id="onpage" aria-labelledby="h-onpage">
+      <div class="block">
+        <h2 id="h-onpage">Textos que Google muestra (SEO On-Page)</h2>
+        <p class="block-lead" id="onpage-lead"></p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Avance de SEO On-Page, inicio contra hoy</caption>
+            <thead>
+              <tr>
+                <th scope="col">Indicador</th>
+                <th scope="col">Inicio (julio)</th>
+                <th scope="col">Actual</th>
+              </tr>
+            </thead>
+            <tbody id="onpage-body"></tbody>
+          </table>
+        </div>
+        <h3 class="sub-h">Lo que falta para cerrar la etapa</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Pendientes de SEO On-Page</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pendiente</th>
+                <th scope="col">Qué significa</th>
+                <th scope="col">Prioridad</th>
+              </tr>
+            </thead>
+            <tbody id="onpage-pendientes"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. POSICIONAMIENTO LOCAL (estrella) ===================== -->
+    <section id="local" aria-labelledby="h-local">
+      <div class="block">
+        <h2 id="h-local">Posicionamiento local: el salto</h2>
+        <p class="block-lead" id="local-lead"></p>
+
+        <div class="chart">
+          <div class="chart-hint">
+            <span class="chart-key"><i class="key-antes" aria-hidden="true"></i> Antes</span>
+            <span class="chart-key"><i class="key-ahora" aria-hidden="true"></i> Ahora</span>
+            <span>Barra más corta = mejor posición. La posición 1 es el primer resultado de Google.</span>
+          </div>
+          <div id="salto-local"></div>
+        </div>
+
+        <div class="impresiones-nota" id="impresiones-nota"></div>
+
+        <h3 class="sub-h">Palabras clave objetivo y su meta</h3>
+        <p class="block-note" id="keywords-lead"></p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Palabras clave objetivo con posición base y meta</caption>
+            <thead>
+              <tr>
+                <th scope="col">Palabra clave</th>
+                <th scope="col">Volumen (país)</th>
+                <th scope="col">Posición hoy</th>
+                <th scope="col">Meta 3-6 meses</th>
+              </tr>
+            </thead>
+            <tbody id="keywords-body"></tbody>
+          </table>
+        </div>
+        <p class="footnote" id="keywords-bonus"></p>
+      </div>
+    </section>
+
+    <!-- ===================== 6. TRÁFICO ===================== -->
+    <section id="trafico" aria-labelledby="h-trafico">
+      <div class="block">
+        <h2 id="h-trafico">Tráfico total: la contrapartida honesta</h2>
+        <p class="block-lead" id="trafico-lead"></p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Clics e impresiones, 28 días contra 28 días</caption>
+            <thead>
+              <tr>
+                <th scope="col">Indicador (28 vs 28 días)</th>
+                <th scope="col">Período anterior</th>
+                <th scope="col">Últimos 28 días</th>
+              </tr>
+            </thead>
+            <tbody id="trafico-body"></tbody>
+          </table>
+        </div>
+        <div class="context-box" id="trafico-contexto"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CTR ===================== -->
+    <section id="ctr" aria-labelledby="h-ctr">
+      <div class="block">
+        <h2 id="h-ctr">CTR donde se aplicaron los metadatos</h2>
+        <p class="block-lead" id="ctr-lead"></p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Porcentaje de clics antes y ahora</caption>
+            <thead>
+              <tr>
+                <th scope="col">Página</th>
+                <th scope="col">CTR antes</th>
+                <th scope="col">CTR ahora</th>
+                <th scope="col">Cambio</th>
+              </tr>
+            </thead>
+            <tbody id="ctr-body"></tbody>
+          </table>
+        </div>
+        <p class="footnote" id="ctr-nota"></p>
+      </div>
+    </section>
+
+    <!-- ===================== 8. CLARITY ===================== -->
+    <section id="visitantes" aria-labelledby="h-visitantes">
+      <div class="block">
+        <h2 id="h-visitantes">Comportamiento de los visitantes</h2>
+        <p class="block-lead" id="clarity-lead"></p>
+
+        <div class="two-col two-col--top">
+          <div class="block">
+            <h3 class="sub-h">El popup es la puerta a admisiones</h3>
+            <div class="table-scroll">
+              <table class="data-table">
+                <caption class="visually-hidden">Elementos más tocados de la portada</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Elemento más tocado (portada)</th>
+                    <th scope="col">Móvil</th>
+                    <th scope="col">Computador</th>
+                  </tr>
+                </thead>
+                <tbody id="clics-body"></tbody>
+              </table>
+            </div>
+            <p class="block-note" id="clics-lectura"></p>
+          </div>
+
+          <div class="block">
+            <h3 class="sub-h">Cuánto de la página se lee</h3>
+            <div class="table-scroll">
+              <table class="data-table">
+                <caption class="visually-hidden">Profundidad de scroll por dispositivo</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Punto de la página</th>
+                    <th scope="col">Móvil</th>
+                    <th scope="col">Computador</th>
+                  </tr>
+                </thead>
+                <tbody id="scroll-body"></tbody>
+              </table>
+            </div>
+            <div class="destacado">
+              <span class="destacado-num" id="scroll-num"></span>
+              <p id="scroll-texto"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. CRITERIOS DE ÉXITO ===================== -->
+    <section id="criterios" aria-labelledby="h-criterios">
+      <div class="block">
+        <h2 id="h-criterios">Cumplimiento de los criterios de éxito</h2>
+        <p class="block-lead" id="criterios-lead"></p>
+        <div class="legend">
+          <span class="legend-title">Semáforo</span>
+          <span class="legend-item"><span class="dot dot-verde" aria-hidden="true"></span> Cumplido</span>
+          <span class="legend-item"><span class="dot dot-rojo" aria-hidden="true"></span> Incumplido</span>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="visually-hidden">Criterios comprometidos en la propuesta y su estado</caption>
+            <thead>
+              <tr>
+                <th scope="col">Indicador (propuesta)</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Comentario</th>
+              </tr>
+            </thead>
+            <tbody id="criterios-body"></tbody>
+          </table>
+        </div>
+        <div class="context-box" id="criterios-alcance"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 10. PRÓXIMOS PASOS ===================== -->
+    <section id="proximos" aria-labelledby="h-proximos">
+      <div class="block">
+        <h2 id="h-proximos">Próximos pasos</h2>
+        <p class="block-lead" id="proximos-lead"></p>
+        <div class="roadmap" id="roadmap"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p id="footer-texto"></p></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
